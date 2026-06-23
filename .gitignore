@@ -1,0 +1,13 @@
+# Pythonのキャッシュを除外
+__pycache__/
+*.pyc
+
+# 大容量のデータやモデルファイルを除外
+*.csv
+*.pkl
+*.pickle
+
+# 仮想環境（もし使っていれば）
+.venv/
+venv/
+env/

@@ -1,1 +1,1 @@
-# リポジトリの説明
+# CBT-Hybrid-Model
